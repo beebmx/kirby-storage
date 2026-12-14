@@ -2,6 +2,10 @@
 
 All notable changes to `Storage` will be documented in this file.
 
+## 1.0.1 - 2026-12-13
+
+- The `memory` driver needs `league/flysystem-memory` `^3.29`: older versions can't move a file onto an existing path, so pages that were renamed, moved or duplicated left their old files on the disk.
+
 ## 1.0.0 - 2026-12-13
 
 - Initial release for Kirby 6 and PHP `^8.4`, built on [Flysystem](https://flysystem.thephpleague.com/docs/) `^3.29`.
