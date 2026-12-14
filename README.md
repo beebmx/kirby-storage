@@ -11,7 +11,7 @@
 Cloudflare R2, DigitalOcean Spaces or MinIO), FTP, SFTP, another local folder, or any filesystem with a [Flysystem](https://flysystem.thephpleague.com/docs/) adapter.
 
 Once it's configured, nothing changes for your templates and controllers: `$page->text()` reads the content from the disk, and `$file->url()` points to the disk.
-When you need a disk yourself, the `Storage` facade works like the [filesystem of Laravel](https://laravel.com/docs/filesystem), and the `storage` field
+When you need a disk yourself, the `Storage` facade reads and writes the files of any disk, and the `storage` field
 lists, uploads and deletes the files of any disk from the Panel.
 
 ****
@@ -294,7 +294,7 @@ The `prefix` option puts all the paths in a folder of the disk, like a bucket sh
 
 When the content is in a disk, **the disk is its only source**: the site, its pages, drafts, templates, languages, files and users are found in the disk,
 and nothing is read from or kept in the `content` and `accounts` folders. They can be empty, or not exist at all, which is what happens on every deploy of
-platforms with an ephemeral filesystem, like Laravel Cloud. Your templates, controllers and page models don't change.
+platforms with an ephemeral filesystem. Your templates, controllers and page models don't change.
 
 Multi-language sites work the same way, with a file for every language (`post.en.txt`, `post.es.txt`), and so do the changes of the Panel (`_changes`).
 
