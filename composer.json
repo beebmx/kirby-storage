@@ -1,0 +1,83 @@
+{
+  "name": "beebmx/kirby-storage",
+  "description": "Store the content and files of your Kirby site in any filesystem: local, Amazon S3, FTP, SFTP and more, powered by Flysystem.",
+  "license": "MIT",
+  "type": "kirby-plugin",
+  "version": "1.0.0",
+  "homepage": "https://github.com/beebmx/kirby-storage",
+  "keywords": [
+    "storage",
+    "filesystem",
+    "flysystem",
+    "s3",
+    "cdn",
+    "kirby",
+    "kirby-plugin",
+    "kirby6"
+  ],
+  "authors": [
+    {
+      "name": "Fernando Gutierrez",
+      "homepage": "https://beeb.mx"
+    }
+  ],
+  "require": {
+    "php": "^8.4",
+    "getkirby/composer-installer": "^1.2",
+    "league/flysystem": "^3.0"
+  },
+  "require-dev": {
+    "getkirby/cli": "^2.0",
+    "getkirby/cms": "^6.0",
+    "laravel/pint": "^1.0",
+    "pestphp/pest": "^5.4",
+    "league/flysystem-memory": "^3.0",
+    "league/flysystem-path-prefixing": "^3.0",
+    "league/flysystem-read-only": "^3.0",
+    "phpstan/phpstan": "^2.1",
+    "league/flysystem-aws-s3-v3": "^3.0",
+    "league/flysystem-ftp": "^3.0",
+    "league/flysystem-sftp-v3": "^3.0"
+  },
+  "suggest": {
+    "league/flysystem-aws-s3-v3": "Required to use the s3 driver (^3.0).",
+    "league/flysystem-ftp": "Required to use the ftp driver (^3.0).",
+    "league/flysystem-sftp-v3": "Required to use the sftp driver (^3.0).",
+    "league/flysystem-memory": "Required to use the memory driver (^3.0).",
+    "league/flysystem-path-prefixing": "Required to use the scoped driver and the prefix option (^3.0).",
+    "league/flysystem-read-only": "Required to use the read-only option (^3.0)."
+  },
+  "autoload": {
+    "files": [
+      "helpers.php"
+    ],
+    "psr-4": {
+      "Beebmx\\KirbyStorage\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "kirby": {
+      "compatible": "^6.0"
+    },
+    "kirby-cms-path": false,
+    "kirby-plugin-path": "tests/Fixtures/site/plugins"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "allow-plugins": {
+      "getkirby/composer-installer": true,
+      "pestphp/pest-plugin": true
+    }
+  },
+  "scripts": {
+    "test": "vendor/bin/pest",
+    "lint": "vendor/bin/pint",
+    "analyse": "vendor/bin/phpstan analyse --memory-limit=1G"
+  }
+}

@@ -1,0 +1,26 @@
+title: Storage
+
+fields:
+  documents:
+    type: storage
+    disk: remote
+    path: documents/{{ page.slug }}
+    accept: .pdf, image/*
+    search: true
+    limit: 2
+  uploads:
+    type: storage
+    disk: remote
+    max: 2
+    min: 1
+    overwrite: true
+    visibility: private
+  readonly:
+    type: storage
+    disk: remote
+    path: readonly
+    create: false
+    delete: false
+  local:
+    type: storage
+    disk: local

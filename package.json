@@ -1,0 +1,20 @@
+{
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "kirbyup dev resources/index.js",
+    "build": "kirbyup resources/index.js"
+  },
+  "devDependencies": {
+    "kirbyup": "^4.0",
+    "kirbyuse": "^2.0.0",
+    "prettier": "^3.0",
+    "vue": "^3.5"
+  },
+  "allowScripts": {
+    "@parcel/watcher": false,
+    "fsevents": false
+  }
+}

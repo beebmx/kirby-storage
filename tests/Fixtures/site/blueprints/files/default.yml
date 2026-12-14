@@ -1,0 +1,5 @@
+title: Default
+
+fields:
+  alt:
+    type: text

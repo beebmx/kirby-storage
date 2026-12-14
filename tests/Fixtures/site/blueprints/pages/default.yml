@@ -1,0 +1,11 @@
+title: Default
+
+fields:
+  text:
+    type: textarea
+  assets:
+    type: storage
+  files:
+    type: filelist
+  children:
+    type: pagelist
