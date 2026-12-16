@@ -14,6 +14,8 @@ Once it's configured, nothing changes for your templates and controllers: `$page
 When you need a disk yourself, the `Storage` facade reads and writes the files of any disk, and the `storage` field
 lists, uploads and deletes the files of any disk from the Panel.
 
+![Storage](/.github/assets/banner.jpg)
+
 ****
 
 ## Overview
